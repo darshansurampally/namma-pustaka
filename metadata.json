@@ -1,0 +1,8 @@
+{
+  "name": "Namma-Pustaka",
+  "description": "Smart Library Assistant for rural schools featuring a digital catalog, QR-based borrowing, and reading leaderboards.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
